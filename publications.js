@@ -29,14 +29,6 @@ const PUBLICATIONS = [
   /* type "working" = active; type "unpublished" = finished, not in a journal.
      Both need a link (PDF or preprint). award = a prize; note = a short story. */
   {
-    title: "Artificial Intelligence and the Future of Public Opinion Research",
-    authors: "D. Sunshine Hillygus, David M. Rothschild, Joshua D. Clinton, Soubhik Barari, Trent D. Buskirk, Frauke Kreuter, Jenny Marlar, Steve Rathje, Aaron Shaw",
-    venue: "", year: 2026, type: "working", featured: false,
-    status: "Forthcoming, Nature",
-    topics: ["public opinion", "polling", "data science"],
-    links: {}
-  },
-  {
     title: "Challenges in Public Opinion Research",
     authors: "Joshua D. Clinton",
     venue: "", year: 2027, type: "working", featured: false,
@@ -163,6 +155,14 @@ const PUBLICATIONS = [
   },
 
   /* ===================== REFEREED ARTICLES ===================== */
+  {
+    title: "Artificial Intelligence and the Future of Public Opinion Research",
+    authors: "D. Sunshine Hillygus, David M. Rothschild, Joshua D. Clinton, Soubhik Barari, Trent D. Buskirk, Frauke Kreuter, Jenny Marlar, Steve Rathje, Aaron Shaw",
+    venue: "Nature", year: 2026, type: "article", featured: true,
+    topics: ["public opinion", "polling", "data science"],
+    abstract: "Artificial intelligence (AI) is rapidly transforming survey research, the primary means of measuring public opinion. Although survey research has continually adapted to technological change, generative AI represents an unusually rapid shift that touches every stage of the survey process. Its capacity to generate human-like language has prompted fears that surveys are on the verge of extinction, especially if AI-generated synthetic respondents replace human ones. These concerns reflect genuine risks but often overgeneralize their scope and consequences. Conversely, AI offers new opportunities to improve survey design, implementation and analysis. In this Perspective, we shift attention from broad claims about the promise or peril of AI to the conditions under which it strengthens or compromises public opinion research. We distinguish the various roles of AI in the survey workflow, highlighting the uneven opportunities and risks. As AI becomes more deeply embedded in survey research, methodological transparency becomes both more difficult and more necessary. We argue that standards for transparency and disclosure are essential for the responsible integration of AI into survey research. Transparency enables evaluation of the role of AI in the survey process, facilitates methodological innovation and helps policymakers, journalists and the public to assess the credibility of resulting claims about public opinion.",
+    links: { doi: "https://doi.org/10.1038/s41586-026-11396-5" }
+  },
   {
     title: "Improving Small-Area Estimates of Public Opinion by Calibrating to Known Population Quantities",
     authors: "Joshua D. Clinton, Will Marble",
