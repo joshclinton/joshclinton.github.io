@@ -83,6 +83,15 @@ const PUBLICATIONS = [
     links: { doi: "https://osf.io/preprints/socarx/d5yx2_v5" }
   },
   {
+    title: "A Needs Assessment for Measuring Geographic-Legislative Associations in the U.S. House of Representatives",
+    authors: "Ashu Gupta, Cameron Owens, Benjamin Wilson-Langman, Max Hill, Jason Cox, Joshua D. Clinton, Clio Andris",
+    venue: "", year: 2026, type: "working", featured: false,
+    status: "Technical report, arXiv",
+    topics: ["Congress", "data science"],
+    abstract: "Political legislation affects the well-being and livelihoods of constituents. In the U.S. Congress a representative’s voting record on bills and legislation is public. These bills have themes associated with them, such as veterans’ affairs, coastal monitoring, agricultural appropriations, etc. A bill on veterans’ affairs may affect a constituency differently if they have a high percentage of veterans. In this work, we demonstrate how congressional vote outcomes can be merged with typical geographic information systems (GIS) data to help compare a legislator’s votes with the geographies of their constituencies to measure the association between district features and legislators’ decisions. We retrieved and tagged bills from the 118th U.S. House of Representatives (Jan. 2023 – Jan. 2025) by manually assigning each bill a set of themes. We then retrieved spatial data at the congressional district level related to each theme. We built a backend database to connect bill information and spatial data, and an interactive map prototype displayed the spatial data related to each theme associated with each bill. Our work helps identify challenges to creating a more accessible and complete system that would facilitate the visualization and analysis of the nature of contemporary Congressional representation. This technical report is primarily written for members of the data science community, and specifically those interested in legislative and geographic data.",
+    links: { doi: "https://arxiv.org/abs/2607.21502" }
+  },
+  {
     title: "Design, Inference, and the Strategic Logic of Suicide Terrorism: A Rejoinder",
     authors: "Joshua D. Clinton, Scott Ashworth, Adam Meirowitz, Kristopher W. Ramsay",
     venue: "", year: 2008, type: "unpublished", featured: false,
