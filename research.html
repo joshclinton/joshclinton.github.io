@@ -155,7 +155,7 @@ function renderPapers() {
     if (p.links.pdf)  links.push(`<a href="${p.links.pdf}" target="_blank">PDF</a>`);
     if (p.links.doi)  links.push(`<a href="${p.links.doi}" target="_blank">${isWP(p) ? "Preprint" : "Journal / DOI"}</a>`);
     if (p.links.data) links.push(`<a href="${p.links.data}">Replication data</a>`);
-    if (p.links.site) links.push(`<a href="${p.links.site}" target="_blank">Interactive results</a>`);
+    if (p.links.site) links.push(`<a class="action-feature" href="${p.links.site}" target="_blank">Interactive results &rarr;</a>`);
     const tags = p.topics.map(t => `<span class="tag">${t}</span>`).join("");
     const awardEl = p.award ? `<p class="paper-award">${p.award}</p>` : "";
     const noteEl  = p.note  ? `<p class="paper-note">${p.note}</p>` : "";

@@ -274,6 +274,11 @@ a:hover { color: var(--oxblood-dim); text-decoration: underline; text-underline-
   color: var(--oak);
 }
 .paper-actions a:hover { color: var(--oxblood); }
+.paper-actions { align-items: center; }
+.paper-actions a.action-feature {      /* a solid button, for a paper with an interactive page */
+  color: var(--ground); background: var(--oxblood); padding: 0.42rem 0.85rem; text-decoration: none;
+}
+.paper-actions a.action-feature:hover { color: var(--ground); background: var(--oxblood-dim); }
 
 .result-count { color: var(--meta); font-size: 0.85rem; margin: 0 0 1rem; letter-spacing: 0.04em; }
 
