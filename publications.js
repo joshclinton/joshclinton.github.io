@@ -29,6 +29,15 @@ const PUBLICATIONS = [
   /* type "working" = active; type "unpublished" = finished, not in a journal.
      Both need a link (PDF or preprint). award = a prize; note = a short story. */
   {
+    title: "AI-Mediated Scholarly Production and Epistemic Collapse in Political Science",
+    authors: "James Bisbee, Joshua D. Clinton",
+    venue: "", year: 2026, type: "working", featured: false,
+    status: "Working paper",
+    topics: ["data science", "methodology"],
+    abstract: "What happens to a research agenda when the choice of what to study is handed to AI? Across 15 models, 16 personas, 5 prompts, 3 harnesses, and 3 political science literatures, we show that AI-generated ideas are both different from and less diverse than the human publications on which they are based. Moreover, they collapse to questions that are distant from what humans typically study and are perceived to be more liberal than published papers using the ANES. These problems can compound as AI-generated ideas become inputs, and although more powerful models need less human input to avoid recursive collapse, they are around half as diverse as human research from the start and collapse without human inputs. As AI-generated research becomes a larger share of the scholarly record, allowing AI to choose the next research idea risks an epistemic collapse toward the narrow set of questions seemingly favored by AI.",
+    links: { pdf: "assets/papers/BC_WP2026.pdf", site: "epistemic-collapse/" }
+  },
+  {
     title: "Challenges in Public Opinion Research",
     authors: "Joshua D. Clinton",
     venue: "", year: 2027, type: "working", featured: false,
@@ -54,15 +63,6 @@ const PUBLICATIONS = [
     topics: ["public opinion"],
     abstract: "A range of scholarship and public polls have documented declining faith in higher education. We explore the origins of this trend. Drawing on five decades of survey data, we show that confidence in higher education has declined for over twenty years, but remains higher than confidence in most other institutions. But Democrats and Republicans have become more divided on higher education than nearly any other institution. The growing partisan gap is almost entirely due to weakening support among Republicans. We show that this is not the result of the changing educational composition of the party coalitions. It appears mostly because of attitude change among partisans. We discuss the implications of this long-term partisan polarization for current proposals to reform higher education, many of which do not grapple with the challenges that this partisan polarization poses.",
     links: {}
-  },
-  {
-    title: "AI-Mediated Scholarly Production and Epistemic Collapse in Political Science",
-    authors: "James Bisbee, Joshua D. Clinton",
-    venue: "", year: 2026, type: "working", featured: false,
-    status: "Working paper",
-    topics: ["data science", "methodology"],
-    abstract: "What happens to a research agenda when the choice of what to study is handed to AI? Across 15 models, 16 personas, 5 prompts, 3 harnesses, and 3 political science literatures, we show that AI-generated ideas are both different from and less diverse than the human publications on which they are based. Moreover, they collapse to questions that are distant from what humans typically study and are perceived to be more liberal than published papers using the ANES. These problems can compound as AI-generated ideas become inputs, and although more powerful models need less human input to avoid recursive collapse, they are around half as diverse as human research from the start and collapse without human inputs. As AI-generated research becomes a larger share of the scholarly record, allowing AI to choose the next research idea risks an epistemic collapse toward the narrow set of questions seemingly favored by AI.",
-    links: { pdf: "assets/papers/BC_WP2026.pdf", site: "epistemic-collapse/" }
   },
   {
     title: "Inferring Donor Motivations from Portfolio Choice: The Importance of Electoral and Ideological Motivations for Individual General Election Donors, 1998–2022",
