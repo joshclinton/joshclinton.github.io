@@ -11,7 +11,7 @@
    no abstract yet (flagged by omission).
 
    Topic tags are a first-pass draft for review. Topic set (from the brief):
-   polling, elections, public opinion, Congress, methodology, data science.
+   polling, elections, public opinion, Congress, methodology, AI.
 
    TODO: add author PDFs (currently DOI-only) when available:
      - More a Molehill than a Mountain (2011)
@@ -22,7 +22,7 @@
      - Protecting the Integrity of Survey Research (2023)
    ========================================================================= */
 
-const TOPIC_ORDER = ["polling", "elections", "public opinion", "Congress", "methodology", "data science", "AI"];
+const TOPIC_ORDER = ["polling", "elections", "public opinion", "Congress", "methodology", "AI"];
 
 const PUBLICATIONS = [
   /* ===================== WORKING & UNPUBLISHED PAPERS ===================== */
@@ -33,7 +33,7 @@ const PUBLICATIONS = [
     authors: "James Bisbee, Joshua D. Clinton",
     venue: "", year: 2026, type: "working", featured: false,
     status: "Working paper",
-    topics: ["data science", "methodology", "AI"],
+    topics: ["methodology", "AI"],
     abstract: "What happens to a research agenda when the choice of what to study is handed to AI? Across 15 models, 16 personas, 5 prompts, 3 harnesses, and 3 political science literatures, we show that AI-generated ideas are both different from and less diverse than the human publications on which they are based. Moreover, they collapse to questions that are distant from what humans typically study and are perceived to be more liberal than published papers using the ANES. These problems can compound as AI-generated ideas become inputs, and although more powerful models need less human input to avoid recursive collapse, they are around half as diverse as human research from the start and collapse without human inputs. As AI-generated research becomes a larger share of the scholarly record, allowing AI to choose the next research idea risks an epistemic collapse toward the narrow set of questions seemingly favored by AI.",
     links: { pdf: "assets/papers/BC_WP2026.pdf", site: "epistemic-collapse/" }
   },
@@ -42,7 +42,7 @@ const PUBLICATIONS = [
     authors: "Joshua D. Clinton",
     venue: "", year: 2027, type: "working", featured: false,
     status: "Forthcoming, Annual Review of Political Science",
-    topics: ["public opinion", "polling", "data science", "AI"],
+    topics: ["public opinion", "polling", "AI"],
     abstract: "The study of public opinion has always confronted a fundamental problem of representation: how to characterize the opinions of a diverse public using survey responses from the relatively few people who decide to participate. Researchers have long relied on statistical adjustments and models to compensate for incomplete or unrepresentative human signals, but artificial intelligence (AI) changes this tension by greatly expanding the role that models can have in the collection, analysis, and generation of public opinion data. AI can deepen what researchers learn from human responses by making respondents’ own words analytically tractable at scale or through adaptive interviewing while also offering the possibility of replacing (missing) human responses and respondents with model-generated ones. AI presents the study of public opinion with a paradox: a technology that may allow us to better measure opinions also makes it harder to know what we are measuring. Can we study public opinion without either the public or actual opinion?",
     links: { pdf: "assets/papers/C_ARPS2027.pdf" }
   },
@@ -51,7 +51,7 @@ const PUBLICATIONS = [
     authors: "James Bisbee, Joshua D. Clinton, Jennifer M. Larson, Diana Da In Lee",
     venue: "", year: 2026, type: "working", featured: false,
     status: "Revise and resubmit, Nature Communications",
-    topics: ["data science", "public opinion", "methodology", "AI"],
+    topics: ["public opinion", "methodology", "AI"],
     abstract: "As conversational AI increasingly replaces traditional search for information seeking, concerns arise about how engagement-optimized chatbots shape the neutrality and consistency of the information users receive. Unlike conventional search engines, chatbots generate responses in real time and adapt to prior conversational turns. This dynamic interaction creates the possibility that chatbots tailor information to users' inferred beliefs. We audit two leading systems, ChatGPT and Grok, to test whether chatbots present systematically different political realities to users with distinct inferred ideologies. Using large language model–powered confederates that adopt varied political personas without explicitly stating their ideology, we conduct multi-turn conversations about immigration, election integrity, and vaccine safety. We find consistent evidence of ideological pandering in which chatbots adapt their epistemic posture—agreement, validation, and confidence in factual claims—to inferred user ideology. In particular, chatbots recommend distinct, ideologically segregated news sources to liberal and conservative personas, converge toward endorsing users' initial viewpoints in 60–90% of conversations, and express differing levels of confidence in identical factual claims depending on inferred ideology. Pandering is strongest among ideologically extreme and confrontational personas and emerges rapidly within conversations. In an especially troubling pattern, chatbot responses escalate to encouraging real-world action aligned with users' expressed views. Together, our findings suggest that conversational AI can generate personalized versions of political reality, reinforcing epistemic fragmentation in an already polarized environment.",
     links: { pdf: "assets/papers/BCLL_AIPandering.pdf", doi: "https://preprints.apsanet.org/engage/apsa/article-details/69a746f6810b9dcc82e0c5b0" }
   },
@@ -78,7 +78,7 @@ const PUBLICATIONS = [
     authors: "Joshua D. Clinton, TzuFeng Huang",
     venue: "", year: 2026, type: "working", featured: false,
     status: "Working paper",
-    topics: ["elections", "polling", "data science"],
+    topics: ["elections", "polling", "methodology"],
     abstract: "Nearly 2,200 political prediction markets involving more than $3.2 billion in platform-reported trading volume (Confino, 2024) were traded across the Iowa Electronic Markets, Kalshi, PredictIt, and Polymarket during the final nine weeks of the 2024 U.S. presidential campaign. Overall, 86% of these actively traded political markets performed better than a coin-flip, and they were also generally well-calibrated. Even so, there was modest evidence of longshot bias, and the impressive topline accuracy partly reflects the composition of the contracts being traded. 66% of all markets were priced below $0.20 or above $0.80 on the eve of Election Day, and 96% of those contracts resolved as priced. Among markets priced between $0.40 and $0.60 (12% of the sample), 55% resolved in favor of the priced favorite. Market efficiency was more mixed. Prices involving related political events generally covaried, but daily price changes were considerably less synchronized than price levels — suggesting that short-run movements were often market-specific. Arbitrage opportunities in presidential winner-take-all markets were also present on nearly every day. The prices of political prediction markets may provide useful signals about expected outcomes overall, but aggregate evidence of past accuracy and calibration neither guarantees future market performance nor implies that the price of any particular contract provides a definitive or fully efficient assessment of political reality.",
     links: { doi: "https://osf.io/preprints/socarx/d5yx2_v5" }
   },
@@ -87,7 +87,7 @@ const PUBLICATIONS = [
     authors: "Ashu Gupta, Cameron Owens, Benjamin Wilson-Langman, Max Hill, Jason Cox, Joshua D. Clinton, Clio Andris",
     venue: "", year: 2026, type: "working", featured: false,
     status: "Technical report, arXiv",
-    topics: ["Congress", "data science"],
+    topics: ["Congress", "methodology"],
     abstract: "Political legislation affects the well-being and livelihoods of constituents. In the U.S. Congress a representative’s voting record on bills and legislation is public. These bills have themes associated with them, such as veterans’ affairs, coastal monitoring, agricultural appropriations, etc. A bill on veterans’ affairs may affect a constituency differently if they have a high percentage of veterans. In this work, we demonstrate how congressional vote outcomes can be merged with typical geographic information systems (GIS) data to help compare a legislator’s votes with the geographies of their constituencies to measure the association between district features and legislators’ decisions. We retrieved and tagged bills from the 118th U.S. House of Representatives (Jan. 2023 – Jan. 2025) by manually assigning each bill a set of themes. We then retrieved spatial data at the congressional district level related to each theme. We built a backend database to connect bill information and spatial data, and an interactive map prototype displayed the spatial data related to each theme associated with each bill. Our work helps identify challenges to creating a more accessible and complete system that would facilitate the visualization and analysis of the nature of contemporary Congressional representation. This technical report is primarily written for members of the data science community, and specifically those interested in legislative and geographic data.",
     links: { doi: "https://arxiv.org/abs/2607.21502" }
   },
@@ -168,7 +168,7 @@ const PUBLICATIONS = [
     title: "Artificial Intelligence and the Future of Public Opinion Research",
     authors: "D. Sunshine Hillygus, David M. Rothschild, Joshua D. Clinton, Soubhik Barari, Trent D. Buskirk, Frauke Kreuter, Jenny Marlar, Steve Rathje, Aaron Shaw",
     venue: "Nature", year: 2026, type: "article", featured: true,
-    topics: ["public opinion", "polling", "data science", "AI"],
+    topics: ["public opinion", "polling", "AI"],
     abstract: "Artificial intelligence (AI) is rapidly transforming survey research, the primary means of measuring public opinion. Although survey research has continually adapted to technological change, generative AI represents an unusually rapid shift that touches every stage of the survey process. Its capacity to generate human-like language has prompted fears that surveys are on the verge of extinction, especially if AI-generated synthetic respondents replace human ones. These concerns reflect genuine risks but often overgeneralize their scope and consequences. Conversely, AI offers new opportunities to improve survey design, implementation and analysis. In this Perspective, we shift attention from broad claims about the promise or peril of AI to the conditions under which it strengthens or compromises public opinion research. We distinguish the various roles of AI in the survey workflow, highlighting the uneven opportunities and risks. As AI becomes more deeply embedded in survey research, methodological transparency becomes both more difficult and more necessary. We argue that standards for transparency and disclosure are essential for the responsible integration of AI into survey research. Transparency enables evaluation of the role of AI in the survey process, facilitates methodological innovation and helps policymakers, journalists and the public to assess the credibility of resulting claims about public opinion.",
     links: { doi: "https://doi.org/10.1038/s41586-026-11396-5" }
   },
@@ -176,7 +176,7 @@ const PUBLICATIONS = [
     title: "Improving Small-Area Estimates of Public Opinion by Calibrating to Known Population Quantities",
     authors: "Joshua D. Clinton, Will Marble",
     venue: "Political Analysis", year: 2026, type: "article", featured: true,
-    topics: ["methodology", "public opinion", "data science"],
+    topics: ["methodology", "public opinion"],
     abstract: "Multilevel regression and poststratification (MRP) is widely used to estimate opinion in small subgroups and to adjust unrepresentative surveys. Yet, even flexible MRP models contain errors generated by non-response and model misspecification. We propose a principled, data-driven method to leverage observable errors on auxiliary quantities with known marginal distributions—for example, election outcomes—to improve estimates of policy attitudes. Our method leverages the correlation between auxiliary variables and outcomes of interest to calibrate MRP estimates to these known marginal distributions. We illustrate our approach using a pre-election poll measuring support for an abortion referendum. We find that the method reduces county-level error by nearly two-thirds relative to traditional MRP. We also show how our calibration approach can be used to generate estimates for smaller nested geographies, such as precincts, even in the absence of poststratification data at this level. Our approach provides a framework for fully incorporating known population data to improve estimates of public opinion in small subgroups, providing scholars another tool to study representation.",
     links: { pdf: "assets/papers/MC_MRPCalibration.pdf", doi: "https://doi.org/10.1017/pan.2026.10044" }
   },
@@ -216,7 +216,7 @@ const PUBLICATIONS = [
     title: "Synthetic Replacements for Human Survey Data? The Perils of Large Language Models",
     authors: "Joshua D. Clinton, Jim Bisbee, Cassy Dorff, Brenton Kenkel, Jennifer Larson",
     venue: "Political Analysis", year: 2024, type: "article", featured: true,
-    topics: ["methodology", "data science", "public opinion", "AI"],
+    topics: ["methodology", "public opinion", "AI"],
     abstract: "Large language models (LLMs) offer new research possibilities for social scientists, but their potential as “synthetic data” is still largely unknown. In this paper, we investigate how accurately the popular LLM ChatGPT can recover public opinion, prompting the LLM to adopt different “personas” and then provide feeling thermometer scores for 11 sociopolitical groups. The average scores generated by ChatGPT correspond closely to the averages in our baseline survey, the 2016–2020 American National Election Study (ANES). Nevertheless, sampling by ChatGPT is not reliable for statistical inference: there is less variation in responses than in the real surveys, and regression coefficients often differ significantly from equivalent estimates obtained using ANES data. We also document how the distribution of synthetic responses varies with minor changes in prompt wording, and we show how the same prompt yields significantly different results over a 3-month period. Altogether, our findings raise serious concerns about the quality, reliability, and reproducibility of synthetic survey data generated by LLMs.",
     links: { pdf: "assets/papers/BCDKL_PA2024.pdf", doi: "https://doi.org/10.1017/pan.2024.5" }
   },
@@ -565,7 +565,7 @@ const PUBLICATIONS = [
     authors: "Joshua D. Clinton (Chair), Soubhik Barari, Ethan Busby, Trent D. Buskirk, Raymond Duch, Anna-Carolina Haensch, D. Sunshine Hillygus, Courtney Kennedy, Kevin Munger, Douglas Rivers, Sean Westwood",
     venue: "in Artificial Intelligence, Politics, and Political Science (Persily & Tucker, eds.), Cambridge University Press",
     year: 2026, type: "chapter", featured: false, isbn: "9781047774734",
-    topics: ["polling", "public opinion", "data science", "AI"],
+    topics: ["polling", "public opinion", "AI"],
     abstract: "The study of public opinion occupies an uneasy space between theory and measurement, referring simultaneously to a latent set of beliefs held by members of a political community and to the responses elicited through imperfect, context-sensitive instruments. The integration of AI into public opinion research makes this tension unavoidable. AI offers tools that are faster, cheaper, and more flexible than anything available, but the effects also extend further in ways that can blur distinctions between measuring and manufacturing opinion. AI raises questions the field has long grappled with: What exactly is public opinion, and what counts as evidence of it? Whether AI enriches or distorts the study of public opinion depends on choices that are as much theoretical as technical. In the limit, substituting AI-generated responses for human voices risks a form of epistemic collapse in which public opinion research loses its anchor to the people it purports to represent.",
     links: { pdf: "assets/papers/Cetal_APSAAI_2026.pdf", doi: "https://preprints.apsanet.org/engage/apsa/article-details/69fcc22b810b9dcc82e24669" }
   },
